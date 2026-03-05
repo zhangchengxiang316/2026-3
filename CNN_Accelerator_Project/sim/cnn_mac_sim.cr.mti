@@ -1,0 +1,310 @@
+D:/CNN_Accelerator_Project/rtl/CNN.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/CNN.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module CNN
+
+Top level modules:
+	CNN
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/utils/RescaleReLu.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/utils/RescaleReLu.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module RescaleReLu
+
+Top level modules:
+	RescaleReLu
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_Mult.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_Mult.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module RescaleReLu_Mult
+
+Top level modules:
+	RescaleReLu_Mult
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_1group.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_1group.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PostProcess_Linear_1group
+
+Top level modules:
+	PostProcess_Linear_1group
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_BiasSelector.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_BiasSelector.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module DWconv_BiasSelector
+
+Top level modules:
+	DWconv_BiasSelector
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_WeightSelector.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_WeightSelector.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module DWconv_WeightSelector
+
+Top level modules:
+	DWconv_WeightSelector
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_BiasSelector.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_BiasSelector.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PostProcess_Linear_BiasSelector
+
+Top level modules:
+	PostProcess_Linear_BiasSelector
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Top.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Top.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PostProcess
+
+Top level modules:
+	PostProcess
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Maxpool_Stream.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Maxpool_Stream.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PostProcess_Maxpool_Stream
+
+Top level modules:
+	PostProcess_Maxpool_Stream
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_WeightSelector.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_WeightSelector.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PostProcess_Linear_WeightSelector
+
+Top level modules:
+	PostProcess_Linear_WeightSelector
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_bias.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_bias.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module asdrlspkb1p64x16cm2sw0_pwconv_bias
+-- Compiling module generic_behav_asdrlspkb1p64x16cm2sw0_pwconv_bias
+
+Top level modules:
+	asdrlspkb1p64x16cm2sw0_pwconv_bias
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer1/Conv1_layer1_Top.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer1/Conv1_layer1_Top.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module Conv_Layer1_Top
+
+Top level modules:
+	Conv_Layer1_Top
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/CNN_DataController.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/CNN_DataController.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module CNN_DataController
+
+Top level modules:
+	CNN_DataController
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_weight.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_weight.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module asdrlspkb1p64x16cm2sw0_pwconv_weight
+-- Compiling module generic_behav_asdrlspkb1p64x16cm2sw0_pwconv_weight
+
+Top level modules:
+	asdrlspkb1p64x16cm2sw0_pwconv_weight
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Compute.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Compute.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module DWconv_Compute
+
+Top level modules:
+	DWconv_Compute
+
+} {} {}} D:/CNN_Accelerator_Project/sim/CNN_Top_tb.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/sim/CNN_Top_tb.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module CNN_Top_tb
+
+Top level modules:
+	CNN_Top_tb
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Controller.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Controller.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PWconv_Controller
+
+Top level modules:
+	PWconv_Controller
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_BiasSelector.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_BiasSelector.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PWconv_BiasSelector
+
+Top level modules:
+	PWconv_BiasSelector
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_RescaleReLu.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_RescaleReLu.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module DWconv_RescaleReLu
+
+Top level modules:
+	DWconv_RescaleReLu
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_WeightSelector.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_WeightSelector.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PWconv_WeightSelector
+
+Top level modules:
+	PWconv_WeightSelector
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/utils/Rescale.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/utils/Rescale.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module Rescale
+
+Top level modules:
+	Rescale
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer1/Conv_Row_Array.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer1/Conv_Row_Array.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module Conv_Row_Array
+
+Top level modules:
+	Conv_Row_Array
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/Memory.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/Memory.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module Memory
+
+Top level modules:
+	Memory
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Compute_Stream.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Compute_Stream.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PWconv_Compute_Stream
+
+Top level modules:
+	PWconv_Compute_Stream
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_linear_weight.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_linear_weight.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module asdrlspkb1p64x16cm2sw0_linear_weight
+-- Compiling module generic_behav_asdrlspkb1p64x16cm2sw0_linear_weight
+
+Top level modules:
+	asdrlspkb1p64x16cm2sw0_linear_weight
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer1/Conv_BiasSelector.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer1/Conv_BiasSelector.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module Conv_BiasSelector
+
+Top level modules:
+	Conv_BiasSelector
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer1/PE.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer1/PE.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module Systolic_PE
+
+Top level modules:
+	Systolic_PE
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_bias.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_bias.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module asdrlspkb1p64x16cm2sw0_dwconv_bias
+-- Compiling module generic_behav_asdrlspkb1p64x16cm2sw0_dwconv_bias
+
+Top level modules:
+	asdrlspkb1p64x16cm2sw0_dwconv_bias
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_OutputControl.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_OutputControl.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module DWconv_OutputControl
+
+Top level modules:
+	DWconv_OutputControl
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Rescale_Stream.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Rescale_Stream.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PostProcess_Rescale_Stream
+
+Top level modules:
+	PostProcess_Rescale_Stream
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer1/Conv_WeightSelector.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer1/Conv_WeightSelector.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module Conv_WeightSelector
+
+Top level modules:
+	Conv_WeightSelector
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_weight.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_weight.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module asdrlspkb1p64x16cm2sw0_dwconv_weight
+-- Compiling module generic_behav_asdrlspkb1p64x16cm2sw0_dwconv_weight
+
+Top level modules:
+	asdrlspkb1p64x16cm2sw0_dwconv_weight
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Top.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Top.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module DWconv_Top
+
+Top level modules:
+	DWconv_Top
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_sigmoid.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_sigmoid.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module asdrlspkb1p64x16cm2sw0_sigmoid
+-- Compiling module generic_behav_asdrlspkb1p64x16cm2sw0_sigmoid
+
+Top level modules:
+	asdrlspkb1p64x16cm2sw0_sigmoid
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/utils/Rescale_Shifter.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/utils/Rescale_Shifter.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module Rescale_Shifter
+
+Top level modules:
+	Rescale_Shifter
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_ShifterReLu.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_ShifterReLu.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module RescaleReLu_ShifterReLu
+
+Top level modules:
+	RescaleReLu_ShifterReLu
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer1/Conv_Activation.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer1/Conv_Activation.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module Conv_Activation
+
+Top level modules:
+	Conv_Activation
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_bias.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_bias.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module asdrlspkb1p64x16cm2sw0_conv_bias
+-- Compiling module generic_behav_asdrlspkb1p64x16cm2sw0_conv_bias
+
+Top level modules:
+	asdrlspkb1p64x16cm2sw0_conv_bias
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer2_DW/DWcon_LineBuffer.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer2_DW/DWcon_LineBuffer.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module DWconv_LineBuffer
+
+Top level modules:
+	DWconv_LineBuffer
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Sigmoid.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Sigmoid.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PostProcess_Sigmoid
+
+Top level modules:
+	PostProcess_Sigmoid
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer1/Conv_DataSelector.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer1/Conv_DataSelector.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module Conv_DataSelector
+
+Top level modules:
+	Conv_DataSelector
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_weight.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_weight.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module asdrlspkb1p64x16cm2sw0_conv_weight
+-- Compiling module generic_behav_asdrlspkb1p64x16cm2sw0_conv_weight
+
+Top level modules:
+	asdrlspkb1p64x16cm2sw0_conv_weight
+
+} {} {}} D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_Top.v {1 {vlog -work work -vopt D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_Top.v
+Model Technology ModelSim SE-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+-- Compiling module PostProcess_Linear_Top
+
+Top level modules:
+	PostProcess_Linear_Top
+
+} {} {}}

@@ -1,0 +1,40 @@
+// 路径: rtl/post_process/PostProcess_Maxpool_Stream.v
+module PostProcess_Maxpool_Stream (
+    input clk,
+    input rst_b,
+    input en,
+    input [4:0] cnt_in,      // 通道索引 0-31
+    input [3:0] pos_in,      // 位置索引 0-35 (18*2)
+    input signed [7:0] data_in,
+    output reg signed [7:0] data_out,
+    output reg data_out_valid
+);
+    // 针对 2x2 池化，我们需要在空间上记录最大值
+    // 这里简化处理：假设输入已经是经过 Flatten 逻辑排序后的流
+    // 根据文档 (7)，池化核 2x2，stride=2
+    
+    reg signed [7:0] max_val;
+
+    always @(posedge clk or negedge rst_b) begin
+        if (!rst_b) begin
+            max_val <= 8'sh80;
+            data_out <= 8'd0;
+            data_out_valid <= 1'b0;
+        end else if (en) begin
+            // 激活层 ReLU 处理
+            wire signed [7:0] relu_data = (data_in[7] == 1'b0) ? data_in : 8'd0;
+
+            // 简化的空间池化逻辑 (示例基于 2x2 窗口累积)
+            // 实际需根据 pos_in 的具体扫描顺序判断 2x2 窗口边界
+            if (pos_in[0] == 1'b0) begin // 窗口第一个元素
+                max_val <= relu_data;
+                data_out_valid <= 1'b0;
+            end else begin
+                data_out <= (relu_data > max_val) ? relu_data : max_val;
+                data_out_valid <= 1'b1; // 每两个点出一个最大值
+            end
+        end else begin
+            data_out_valid <= 1'b0;
+        end
+    end
+endmodule

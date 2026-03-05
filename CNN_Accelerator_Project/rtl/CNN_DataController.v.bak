@@ -1,0 +1,27 @@
+// 路径: rtl/CNN_DataController.v
+module CNN_DataController (
+    input clk,
+    input rst_b,
+    input en,
+    output reg [4:0] cnt, // 0-31 通道
+    output reg [3:0] pos  // 0-8 像素位置 (示例值，根据具体层数调整)
+);
+
+    parameter CNT_MAX = 32;
+    parameter POS_MAX = 9; 
+
+    always @(posedge clk or negedge rst_b) begin
+        if (~rst_b) begin
+            cnt <= 0;
+            pos <= 0;
+        end else if (en) begin
+            if (cnt == CNT_MAX - 1) begin
+                cnt <= 0;
+                pos <= (pos == POS_MAX - 1) ? 0 : pos + 1;
+            end else begin
+                cnt <= cnt + 1;
+            end
+        end
+    end
+
+endmodule

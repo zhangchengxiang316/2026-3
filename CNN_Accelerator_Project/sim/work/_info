@@ -1,0 +1,1038 @@
+m255
+K4
+z2
+13
+cModel Technology
+dD:/modelismproject/DIC
+!s112 0.1
+!i10d 8192
+!i10e 25
+!i10f 100
+vasdrlspkb1p64x16cm2sw0_conv_bias
+Z0 !s110 1772701807
+Ih4HEO5REJZ6I@A;UOBH8d0
+Z1 V`JN@9S9cnhjKRR_L]QIcM3
+Z2 dD:/CNN_Accelerator_Project/sim
+Z3 w1772418320
+Z4 8D:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_bias.v
+Z5 FD:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_bias.v
+L0 72
+Z6 OL;L;10.2c;57
+r1
+31
+Z7 !s108 1772701807.130000
+Z8 !s107 D:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_bias.v|
+Z9 !s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_bias.v|
+Z10 o-work work -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+!s100 [Hd;NcB79@4a5VZn`V@DR2
+!i10b 1
+!s85 0
+!i111 0
+vasdrlspkb1p64x16cm2sw0_conv_weight
+R1
+r1
+31
+I<fa^ecFF3NKkXMC6VL2=U0
+R2
+R3
+Z11 8D:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_weight.v
+Z12 FD:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_weight.v
+L0 72
+R6
+Z13 !s108 1772701807.190000
+Z14 !s107 D:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_weight.v|
+Z15 !s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer1/asdrlspkb1p64x16cm2sw0_conv_weight.v|
+R10
+!s85 0
+!s100 YDC8I>WYCS]U0CO1D`_oF0
+!i10b 1
+!i111 0
+vasdrlspkb1p64x16cm2sw0_dwconv_bias
+R1
+r1
+31
+IDGCePV=0i6:J1fE]jz7F[0
+R2
+R3
+Z16 8D:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_bias.v
+Z17 FD:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_bias.v
+L0 72
+R6
+Z18 !s108 1772701808.033000
+Z19 !s107 D:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_bias.v|
+Z20 !s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_bias.v|
+R10
+!s85 0
+!s100 GUNJ;=2<S3cX75E47kgfZ2
+!i10b 1
+!i111 0
+vasdrlspkb1p64x16cm2sw0_dwconv_weight
+R1
+r1
+31
+IME59hI_O1z6fo=]8MiBH03
+R2
+R3
+Z21 8D:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_weight.v
+Z22 FD:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_weight.v
+L0 72
+R6
+Z23 !s108 1772701808.155000
+Z24 !s107 D:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_weight.v|
+Z25 !s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer2_DW/asdrlspkb1p64x16cm2sw0_dwconv_weight.v|
+R10
+!s85 0
+!s100 3:M7ZI0jE:TJ>mbK<cMUm3
+!i10b 1
+!i111 0
+vasdrlspkb1p64x16cm2sw0_linear_weight
+R1
+r1
+31
+I;2h]Ym`JR]]O0Q=Hh;F5f2
+R2
+R3
+Z26 8D:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_linear_weight.v
+Z27 FD:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_linear_weight.v
+L0 72
+R6
+Z28 !s108 1772701810.958000
+Z29 !s107 D:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_linear_weight.v|
+Z30 !s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_linear_weight.v|
+R10
+!s85 0
+!s100 Kd<lSWMJ<<mN`j:YlP9Ji1
+!i10b 1
+!i111 0
+vasdrlspkb1p64x16cm2sw0_pwconv_bias
+R1
+r1
+31
+IBXhifnoNX^`h]Q09YBNL<0
+R2
+R3
+Z31 8D:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_bias.v
+Z32 FD:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_bias.v
+L0 72
+R6
+Z33 !s108 1772701808.911000
+Z34 !s107 D:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_bias.v|
+Z35 !s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_bias.v|
+R10
+!s85 0
+!s100 ]R24ghzmYUn:GX^Wm>@P22
+!i10b 1
+!i111 0
+vasdrlspkb1p64x16cm2sw0_pwconv_weight
+R1
+r1
+31
+ITR7g5A7D;NEh5dYMl]F3^3
+R2
+R3
+Z36 8D:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_weight.v
+Z37 FD:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_weight.v
+L0 72
+R6
+Z38 !s108 1772701808.983000
+Z39 !s107 D:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_weight.v|
+Z40 !s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer3_PW/asdrlspkb1p64x16cm2sw0_pwconv_weight.v|
+R10
+!s85 0
+!s100 `O4OWN[fNKmGNZLn=aVke0
+!i10b 1
+!i111 0
+vasdrlspkb1p64x16cm2sw0_sigmoid
+R1
+r1
+31
+IViRz[cK9jkCV8l=Kk:;U41
+R2
+R3
+Z41 8D:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_sigmoid.v
+Z42 FD:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_sigmoid.v
+L0 72
+R6
+Z43 !s108 1772701811.034000
+Z44 !s107 D:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_sigmoid.v|
+Z45 !s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/PostProcess/asdrlspkb1p64x16cm2sw0_sigmoid.v|
+R10
+!s85 0
+!s100 IBX]0zC>ccJ6K7H=iYclJ0
+!i10b 1
+!i111 0
+vCNN
+R1
+r1
+31
+IYodB^H<2EnNM07Ko1DT3T2
+R2
+w1772700666
+8D:/CNN_Accelerator_Project/rtl/CNN.v
+FD:/CNN_Accelerator_Project/rtl/CNN.v
+L0 2
+R6
+R10
+n@c@n@n
+!s85 0
+!s100 6@7QDfI3_=_4Y_VKSEhZT2
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/CNN.v|
+!s108 1772701806.918000
+!s107 D:/CNN_Accelerator_Project/rtl/CNN.v|
+!i10b 1
+!i111 0
+vCNN_DataController
+R1
+r1
+31
+IbAM^DlT3JZjA<cmme`06Z2
+R2
+w1772701062
+8D:/CNN_Accelerator_Project/rtl/CNN_DataController.v
+FD:/CNN_Accelerator_Project/rtl/CNN_DataController.v
+L0 2
+R6
+R10
+n@c@n@n_@data@controller
+!s85 0
+!s100 Na?6B2N:ZPiE?V?UCWBla1
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/CNN_DataController.v|
+!s108 1772701807.014000
+!s107 D:/CNN_Accelerator_Project/rtl/CNN_DataController.v|
+!i10b 1
+!i111 0
+vCNN_Top_tb
+R1
+r1
+31
+IaiO`2iJ:]?lPPmSMM5Y^m1
+R2
+w1772695821
+8D:/CNN_Accelerator_Project/sim/CNN_Top_tb.v
+FD:/CNN_Accelerator_Project/sim/CNN_Top_tb.v
+L0 3
+R6
+R10
+n@c@n@n_@top_tb
+!s85 0
+!s100 <CWki;c<?[IDh88EjM1R[2
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/sim/CNN_Top_tb.v|
+!s108 1772701806.811000
+!s107 D:/CNN_Accelerator_Project/sim/CNN_Top_tb.v|
+!i10b 1
+!i111 0
+vConv_Activation
+R1
+r1
+31
+I;Wg3KED;BT;g4io6ICJih0
+R2
+Z46 w1772639827
+8D:/CNN_Accelerator_Project/rtl/layer1/Conv_Activation.v
+FD:/CNN_Accelerator_Project/rtl/layer1/Conv_Activation.v
+L0 2
+R6
+R10
+n@conv_@activation
+!s85 0
+!s100 D5?`BNl3=AP9BXUM<lMeY1
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer1/Conv_Activation.v|
+!s108 1772701807.251000
+!s107 D:/CNN_Accelerator_Project/rtl/layer1/Conv_Activation.v|
+!i10b 1
+!i111 0
+vConv_BiasSelector
+Z47 !s110 1772701807
+II262[T`g_UG6ERFU3XnlQ0
+R1
+R2
+R46
+8D:/CNN_Accelerator_Project/rtl/layer1/Conv_BiasSelector.v
+FD:/CNN_Accelerator_Project/rtl/layer1/Conv_BiasSelector.v
+L0 1
+R6
+r1
+31
+R10
+n@conv_@bias@selector
+!s100 I]IeMF02B6AViKGnF=^Bl2
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer1/Conv_BiasSelector.v|
+!s108 1772701807.358000
+!s107 D:/CNN_Accelerator_Project/rtl/layer1/Conv_BiasSelector.v|
+!i10b 1
+!s85 0
+!i111 0
+vConv_DataSelector
+R1
+r1
+31
+I7RN@;UeY?Z`R2Z2FmdY3k1
+R2
+R46
+8D:/CNN_Accelerator_Project/rtl/layer1/Conv_DataSelector.v
+FD:/CNN_Accelerator_Project/rtl/layer1/Conv_DataSelector.v
+L0 1
+R6
+R10
+n@conv_@data@selector
+!s85 0
+!s100 3FI[3Ue[7j?Kbmbz>VJ7^2
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer1/Conv_DataSelector.v|
+!s108 1772701807.458000
+!s107 D:/CNN_Accelerator_Project/rtl/layer1/Conv_DataSelector.v|
+!i10b 1
+!i111 0
+vConv_Layer1_Top
+R1
+r1
+31
+In0jBn?F20VS_h<k[fV`Tg3
+R2
+Z48 w1772679895
+8D:/CNN_Accelerator_Project/rtl/layer1/Conv1_layer1_Top.v
+FD:/CNN_Accelerator_Project/rtl/layer1/Conv1_layer1_Top.v
+L0 2
+R6
+R10
+n@conv_@layer1_@top
+!s85 0
+!s100 AV`Fc3Z0WYIN5^KEOCR]l3
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer1/Conv1_layer1_Top.v|
+!s108 1772701807.814000
+!s107 D:/CNN_Accelerator_Project/rtl/layer1/Conv1_layer1_Top.v|
+!i10b 1
+!i111 0
+vConv_Row_Array
+R1
+r1
+31
+IbELS3HI`U3S1iiGe88KA61
+R2
+R48
+8D:/CNN_Accelerator_Project/rtl/layer1/Conv_Row_Array.v
+FD:/CNN_Accelerator_Project/rtl/layer1/Conv_Row_Array.v
+L0 2
+R6
+R10
+n@conv_@row_@array
+!s85 0
+!s100 Z6]1H6N>e[7ceI_foOY1`3
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer1/Conv_Row_Array.v|
+!s108 1772701807.584000
+!s107 D:/CNN_Accelerator_Project/rtl/layer1/Conv_Row_Array.v|
+!i10b 1
+!i111 0
+vConv_WeightSelector
+R1
+r1
+31
+I7K>05liJz4ODi>efH5akP2
+R2
+R46
+8D:/CNN_Accelerator_Project/rtl/layer1/Conv_WeightSelector.v
+FD:/CNN_Accelerator_Project/rtl/layer1/Conv_WeightSelector.v
+L0 2
+R6
+R10
+n@conv_@weight@selector
+!s85 0
+!s100 cPRhdE[N1UTlogN>agIIK0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer1/Conv_WeightSelector.v|
+!s108 1772701807.669000
+!s107 D:/CNN_Accelerator_Project/rtl/layer1/Conv_WeightSelector.v|
+!i10b 1
+!i111 0
+vDWconv_BiasSelector
+R1
+r1
+31
+In>ibW6g_lfZRb9P^zg_[n1
+R2
+R3
+8D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_BiasSelector.v
+FD:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_BiasSelector.v
+L0 1
+R6
+R10
+n@d@wconv_@bias@selector
+!s85 0
+!s100 1I=F9ad3nmBM15JX5:L:I2
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_BiasSelector.v|
+!s108 1772701808.389000
+!s107 D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_BiasSelector.v|
+!i10b 1
+!i111 0
+vDWconv_Compute
+R1
+r1
+31
+Ilf`mT9J^]L:fKnUWUF=_]0
+R2
+w1772699809
+8D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Compute.v
+FD:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Compute.v
+L0 2
+R6
+R10
+n@d@wconv_@compute
+!s85 0
+!s100 4dRl_4S1[^<QeZJ=iGebA3
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Compute.v|
+!s108 1772701808.507000
+!s107 D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Compute.v|
+!i10b 1
+!i111 0
+vDWconv_LineBuffer
+R1
+r1
+31
+I`82`NokGHQ;_Ko[2j[`6X2
+R2
+R46
+8D:/CNN_Accelerator_Project/rtl/layer2_DW/DWcon_LineBuffer.v
+FD:/CNN_Accelerator_Project/rtl/layer2_DW/DWcon_LineBuffer.v
+L0 2
+R6
+R10
+n@d@wconv_@line@buffer
+!s85 0
+!s100 XLa>z45RZAX16Z`Q60EW82
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer2_DW/DWcon_LineBuffer.v|
+!s108 1772701808.295000
+!s107 D:/CNN_Accelerator_Project/rtl/layer2_DW/DWcon_LineBuffer.v|
+!i10b 1
+!i111 0
+vDWconv_OutputControl
+Im8OZG^:]6fnz;;CiH_l@70
+R1
+R2
+R48
+8D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_OutputControl.v
+FD:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_OutputControl.v
+L0 2
+R6
+r1
+31
+R10
+n@d@wconv_@output@control
+!s110 1772701808
+!s100 Kn3kG<eng7zSVflNhNKHC2
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_OutputControl.v|
+!s108 1772701808.572000
+!s107 D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_OutputControl.v|
+!i10b 1
+!s85 0
+!i111 0
+vDWconv_RescaleReLu
+R1
+r1
+31
+IfYBN2i<b_T29@W^EA0RMO2
+R2
+Z49 w1772679894
+8D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_RescaleReLu.v
+FD:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_RescaleReLu.v
+L0 2
+R6
+R10
+n@d@wconv_@rescale@re@lu
+!s85 0
+!s100 DSo[6<_Kh6zbei;KEfie:0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_RescaleReLu.v|
+!s108 1772701808.634000
+!s107 D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_RescaleReLu.v|
+!i10b 1
+!i111 0
+vDWconv_Top
+R1
+r1
+31
+IiEgT]?G?cY:@][dWUb9WO1
+R2
+R48
+8D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Top.v
+FD:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Top.v
+L0 2
+R6
+R10
+n@d@wconv_@top
+!s85 0
+!s100 ndH4VSDhc_Sjamc=4hI`^0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Top.v|
+!s108 1772701808.708000
+!s107 D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_Top.v|
+!i10b 1
+!i111 0
+vDWconv_WeightSelector
+R1
+r1
+31
+INUEc^=:SK?Jn0I2?[6@Qh1
+R2
+R46
+8D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_WeightSelector.v
+FD:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_WeightSelector.v
+L0 2
+R6
+R10
+n@d@wconv_@weight@selector
+!s85 0
+!s100 K2>nA<F@NO8hPn95FYiX=1
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_WeightSelector.v|
+!s108 1772701808.841000
+!s107 D:/CNN_Accelerator_Project/rtl/layer2_DW/DWconv_WeightSelector.v|
+!i10b 1
+!i111 0
+vgeneric_behav_asdrlspkb1p64x16cm2sw0_conv_bias
+R47
+I>86iLaeb@ne560i6cghGT1
+R1
+R2
+R3
+R4
+R5
+Z50 L0 115
+R6
+r1
+31
+R7
+R8
+R9
+R10
+!s100 CCZlWgPXcPAN]NjV[2QCW3
+!i10b 1
+!s85 0
+!i111 0
+vgeneric_behav_asdrlspkb1p64x16cm2sw0_conv_weight
+R1
+r1
+31
+I]@WM1Dj9SGo;Ei[<XCX`N1
+R2
+R3
+R11
+R12
+R50
+R6
+R13
+R14
+R15
+R10
+!s85 0
+!s100 de9a;SJMXZ75h8O54<<Q`0
+!i10b 1
+!i111 0
+vgeneric_behav_asdrlspkb1p64x16cm2sw0_dwconv_bias
+R1
+r1
+31
+In3LGD9DIUKO8F74lK2`C?3
+R2
+R3
+R16
+R17
+R50
+R6
+R18
+R19
+R20
+R10
+!s85 0
+!s100 I=Pzo=BPQekC`2lKVFE@@2
+!i10b 1
+!i111 0
+vgeneric_behav_asdrlspkb1p64x16cm2sw0_dwconv_weight
+R1
+r1
+31
+IT^_AF6TCYJa1YLPLJd=Zi1
+R2
+R3
+R21
+R22
+R50
+R6
+R23
+R24
+R25
+R10
+!s85 0
+!s100 z?h_UEhlKf0b7^=DFhNVI0
+!i10b 1
+!i111 0
+vgeneric_behav_asdrlspkb1p64x16cm2sw0_linear_weight
+R1
+r1
+31
+IbeOmQ@Ee<d>UTFLIf[4<c1
+R2
+R3
+R26
+R27
+R50
+R6
+R28
+R29
+R30
+R10
+!s85 0
+!s100 =ed1eIEfhCghHnEhBao=W1
+!i10b 1
+!i111 0
+vgeneric_behav_asdrlspkb1p64x16cm2sw0_pwconv_bias
+R1
+r1
+31
+IIAH5YznD<<?6]lB?j3zaH3
+R2
+R3
+R31
+R32
+R50
+R6
+R33
+R34
+R35
+R10
+!s85 0
+!s100 IWcJz>cCD_]HhKTHh6=OX2
+!i10b 1
+!i111 0
+vgeneric_behav_asdrlspkb1p64x16cm2sw0_pwconv_weight
+R1
+r1
+31
+I7Mz56VTR<3:=;G2Lb=noC2
+R2
+R3
+R36
+R37
+R50
+R6
+R38
+R39
+R40
+R10
+!s85 0
+!s100 2YZ]9EP^m82AZ75LBdo6S2
+!i10b 1
+!i111 0
+vgeneric_behav_asdrlspkb1p64x16cm2sw0_sigmoid
+R1
+r1
+31
+IAjJ4F<VVTcIF1NFIK3<BX2
+R2
+R3
+R41
+R42
+R50
+R6
+R43
+R44
+R45
+R10
+!s85 0
+!s100 Q5XmDEg7[1<mTU5e]KeR01
+!i10b 1
+!i111 0
+vMemory
+R1
+r1
+31
+ID=o5f@Ro9OGK4Kfc=2[V;3
+R2
+R3
+8D:/CNN_Accelerator_Project/rtl/Memory.v
+FD:/CNN_Accelerator_Project/rtl/Memory.v
+L0 1
+R6
+R10
+n@memory
+!s85 0
+!s100 Sm7bS7Y4l[hle6hHa9mH]3
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/Memory.v|
+!s108 1772701806.865000
+!s107 D:/CNN_Accelerator_Project/rtl/Memory.v|
+!i10b 1
+!i111 0
+vPostProcess
+R1
+r1
+31
+InC8[AlH7jLUE8Ij?9]70Q2
+R2
+Z51 w1772692084
+8D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Top.v
+FD:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Top.v
+L0 2
+R6
+R10
+n@post@process
+!s85 0
+!s100 WB3EVYbM95o@6SGSE:9j;0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Top.v|
+!s108 1772701811.464000
+!s107 D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Top.v|
+!i10b 1
+!i111 0
+vPostProcess_Linear_1group
+R1
+r1
+31
+ITDf7dzYaUOLak>i=6nmO<2
+R2
+R51
+8D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_1group.v
+FD:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_1group.v
+L0 2
+R6
+R10
+n@post@process_@linear_1group
+!s85 0
+!s100 U?afR0BbA4GAfXGoKDcAg0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_1group.v|
+!s108 1772701811.087000
+!s107 D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_1group.v|
+!i10b 1
+!i111 0
+vPostProcess_Linear_BiasSelector
+R1
+r1
+31
+I6jgkH@afc<Gb2]6hY2=La3
+R2
+R3
+8D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_BiasSelector.v
+FD:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_BiasSelector.v
+L0 1
+R6
+R10
+n@post@process_@linear_@bias@selector
+!s85 0
+!s100 A8XaG0DV>HFLGHeFc]3]T1
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_BiasSelector.v|
+!s108 1772701811.140000
+!s107 D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_BiasSelector.v|
+!i10b 1
+!i111 0
+vPostProcess_Linear_Top
+R1
+r1
+31
+IeMb2Po1;4W>UA_HT;GeaS0
+R2
+R51
+8D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_Top.v
+FD:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_Top.v
+L0 2
+R6
+R10
+n@post@process_@linear_@top
+!s85 0
+!s100 QholSf]?[jlSlhJ?jEQc73
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_Top.v|
+!s108 1772701811.194000
+!s107 D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_Top.v|
+!i10b 1
+!i111 0
+vPostProcess_Linear_WeightSelector
+R1
+r1
+31
+I7eLDAcKTA@TN>1oe=QPYc0
+R2
+R51
+8D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_WeightSelector.v
+FD:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_WeightSelector.v
+L0 1
+R6
+R10
+n@post@process_@linear_@weight@selector
+!s85 0
+!s100 JH0=7ObU8RmL6A5DN]Fge0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_WeightSelector.v|
+!s108 1772701811.247000
+!s107 D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Linear_WeightSelector.v|
+!i10b 1
+!i111 0
+vPostProcess_Maxpool_Stream
+R1
+r1
+31
+IMH^jVS7=gCPJ<1I3@Ah?_2
+R2
+w1772695201
+8D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Maxpool_Stream.v
+FD:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Maxpool_Stream.v
+L0 2
+R6
+R10
+n@post@process_@maxpool_@stream
+!s85 0
+!s100 4>P=e13n@W4S`4znShc7J2
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Maxpool_Stream.v|
+!s108 1772701811.301000
+!s107 D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Maxpool_Stream.v|
+!i10b 1
+!i111 0
+vPostProcess_Rescale_Stream
+R1
+r1
+31
+Ia[Mh>37cW:MaDf82Skfe73
+R2
+R51
+8D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Rescale_Stream.v
+FD:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Rescale_Stream.v
+L0 2
+R6
+R10
+n@post@process_@rescale_@stream
+!s85 0
+!s100 Lbz]114WQ9<=EYSEdG1zR2
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Rescale_Stream.v|
+!s108 1772701811.355000
+!s107 D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Rescale_Stream.v|
+!i10b 1
+!i111 0
+vPostProcess_Sigmoid
+R1
+r1
+31
+IAR<OS[KA==SS74g<iI2cR0
+R2
+R51
+8D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Sigmoid.v
+FD:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Sigmoid.v
+L0 1
+R6
+R10
+n@post@process_@sigmoid
+!s85 0
+!s100 I1Fem<2`@HTVC`6^4@`Se0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Sigmoid.v|
+!s108 1772701811.406000
+!s107 D:/CNN_Accelerator_Project/rtl/PostProcess/PostProcess_Sigmoid.v|
+!i10b 1
+!i111 0
+vPWconv_BiasSelector
+R1
+r1
+31
+IVW=BC<<AZ1jZWf=b6VHgF3
+R2
+R48
+8D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_BiasSelector.v
+FD:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_BiasSelector.v
+L0 2
+R6
+R10
+n@p@wconv_@bias@selector
+!s85 0
+!s100 5XoFJRQP5O?enaKDX1m411
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_BiasSelector.v|
+!s108 1772701809.213000
+!s107 D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_BiasSelector.v|
+!i10b 1
+!i111 0
+vPWconv_Compute_Stream
+R1
+r1
+31
+ILezG_cfn31GBnW8cnG5J10
+R2
+R49
+8D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Compute_Stream.v
+FD:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Compute_Stream.v
+L0 2
+R6
+R10
+n@p@wconv_@compute_@stream
+!s85 0
+!s100 `Eh9SMBDlQTTnWhVa7=<S1
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Compute_Stream.v|
+!s108 1772701809.058000
+!s107 D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Compute_Stream.v|
+!i10b 1
+!i111 0
+vPWconv_Controller
+R1
+r1
+31
+I^n?DA?fNgE9]bUC9Z1fe>2
+R2
+R49
+8D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Controller.v
+FD:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Controller.v
+L0 2
+R6
+R10
+n@p@wconv_@controller
+!s85 0
+!s100 =M:OMUoF^m82^fboGIPMz0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Controller.v|
+!s108 1772701809.136000
+!s107 D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Controller.v|
+!i10b 1
+!i111 0
+vPWconv_Top
+R1
+r1
+31
+I4zEdI=nOMV_5GL^NQ0S?G0
+R2
+w1772701810
+8D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Top.v
+FD:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Top.v
+L0 2
+R6
+R10
+n@p@wconv_@top
+!s85 0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Top.v|
+!s100 Wm77AM[`mW[BFb;e7<AXG3
+!s108 1772701810.900000
+!s107 D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Top.v|
+!i10b 1
+!i111 0
+vPWconv_WeightSelector
+R1
+r1
+31
+I1f4S]GNkWEJ=RCI5<8bQQ2
+R2
+R48
+8D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_WeightSelector.v
+FD:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_WeightSelector.v
+L0 2
+R6
+R10
+n@p@wconv_@weight@selector
+!s85 0
+!s100 do[kJ@B_:dJLh54]dEQSL0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_WeightSelector.v|
+!s108 1772701809.277000
+!s107 D:/CNN_Accelerator_Project/rtl/layer3_PW/PWconv_Conv_WeightSelector.v|
+!i10b 1
+!i111 0
+vRescale
+R1
+r1
+31
+I45i8cP;G`gG58mFI0obNX0
+R2
+R3
+8D:/CNN_Accelerator_Project/rtl/utils/Rescale.v
+FD:/CNN_Accelerator_Project/rtl/utils/Rescale.v
+L0 1
+R6
+R10
+n@rescale
+!s85 0
+!s100 ^ClaV9;HCHN=DJz]<XUgR1
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/utils/Rescale.v|
+!s108 1772701811.519000
+!s107 D:/CNN_Accelerator_Project/rtl/utils/Rescale.v|
+!i10b 1
+!i111 0
+vRescale_Shifter
+R1
+r1
+31
+I?hzFfRVScd`11_Eo2GARE1
+R2
+R46
+8D:/CNN_Accelerator_Project/rtl/utils/Rescale_Shifter.v
+FD:/CNN_Accelerator_Project/rtl/utils/Rescale_Shifter.v
+L0 1
+R6
+R10
+n@rescale_@shifter
+!s85 0
+!s100 nPlSn<_D4Z^oWC9:iBL;K3
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/utils/Rescale_Shifter.v|
+!s108 1772701811.572000
+!s107 D:/CNN_Accelerator_Project/rtl/utils/Rescale_Shifter.v|
+!i10b 1
+!i111 0
+vRescaleReLu
+R1
+r1
+31
+IP3_4ze3U7o>a8d:kl1j6e0
+R2
+R3
+8D:/CNN_Accelerator_Project/rtl/utils/RescaleReLu.v
+FD:/CNN_Accelerator_Project/rtl/utils/RescaleReLu.v
+L0 1
+R6
+R10
+n@rescale@re@lu
+!s85 0
+!s100 TQ^NQc80HQ@HY[IaeQ`o63
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/utils/RescaleReLu.v|
+!s108 1772701811.626000
+!s107 D:/CNN_Accelerator_Project/rtl/utils/RescaleReLu.v|
+!i10b 1
+!i111 0
+vRescaleReLu_Mult
+R1
+r1
+31
+IaXXbkJUW`6VG8YVQGa:;K2
+R2
+R3
+8D:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_Mult.v
+FD:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_Mult.v
+L0 1
+R6
+R10
+n@rescale@re@lu_@mult
+!s85 0
+!s100 G]WP@GNojSNFi5FYJHYQE0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_Mult.v|
+!s108 1772701811.677000
+!s107 D:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_Mult.v|
+!i10b 1
+!i111 0
+vRescaleReLu_ShifterReLu
+R1
+r1
+31
+I_gfkQfIP5Db[aiOFdZQfJ0
+R2
+R3
+8D:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_ShifterReLu.v
+FD:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_ShifterReLu.v
+L0 1
+R6
+R10
+n@rescale@re@lu_@shifter@re@lu
+!s85 0
+!s100 mMLg0Q<MDe;78GUDMoG`n0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_ShifterReLu.v|
+!i10b 1
+!s108 1772701811.731000
+!s107 D:/CNN_Accelerator_Project/rtl/utils/RescaleRelu_ShifterReLu.v|
+!i111 0
+vSystolic_PE
+R1
+r1
+!s85 0
+31
+Io:P@25ji8AMoi4FgZCIcj1
+R2
+R46
+8D:/CNN_Accelerator_Project/rtl/layer1/PE.v
+FD:/CNN_Accelerator_Project/rtl/layer1/PE.v
+L0 1
+R6
+R10
+n@systolic_@p@e
+!s100 AgkQmVY>3^PRHjVoS5<G?0
+!s90 -reportprogress|300|-work|work|-vopt|D:/CNN_Accelerator_Project/rtl/layer1/PE.v|
+!s108 1772701807.925000
+!s107 D:/CNN_Accelerator_Project/rtl/layer1/PE.v|
+!i10b 1
+!i111 0

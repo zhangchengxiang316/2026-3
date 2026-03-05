@@ -1,0 +1,68 @@
+// 路径: rtl/CNN.v
+module CNN (
+    input clk,
+    input rst_b,
+    input en,
+    input [0:30*10*8-1] mem, // 初始图像存储
+    output valid,
+    output [31:0] float_out0,
+    output [31:0] float_out1
+);
+
+    // 1. 全局控制器
+    wire [4:0] cnt;
+    wire [3:0] pos;
+    CNN_DataController u_controller (
+        .clk(clk), .rst_b(rst_b), .en(en),
+        .cnt(cnt), .pos(pos)
+    );
+
+    // 2. Layer 1: Conv (脉动阵列/卷积层)
+    wire [4:0] cnt_l1; wire [3:0] pos_l1;
+    wire [7:0] data_l1;
+    wire [8:0] dw_weight_wire; // L2 所需权重
+    Conv_Layer1_Top u_layer1 (
+        .clk(clk), .rst_b(rst_b), .en(en),
+        .cnt_in(cnt), .pos_in(pos), .mem(mem),
+        .cnt_out(cnt_l1), .pos_out(pos_l1),
+        .dwconv_weight(dw_weight_wire), // 输出给 L2 的权重包
+        .output_data(data_l1)           // 单路流出
+    );
+
+    // 3. Layer 2: DWconv (深度可分离卷积)
+    wire [4:0] cnt_l2; wire [3:0] pos_l2;
+    wire [7:0] data_l2;
+    wire [255:0] pw_weight_wire; // L3 所需权重包
+    DWconv_Top u_layer2 (
+        .clk(clk), .rst_b(rst_b), .en(en),
+        .cnt_in(cnt_l1), .pos_in(pos_l1),
+        .select_weight(dw_weight_wire),
+        .input_data(data_l1),
+        .cnt_out(cnt_l2), .pos_out(pos_l2),
+        .pwconv_weight(pw_weight_wire), // 传递权重包
+        .output_data(data_l2)           // 单路流出
+    );
+
+    // 4. Layer 3: PWconv (逐点卷积)
+    wire [4:0] cnt_l3; wire [3:0] pos_l3;
+    wire signed [7:0] data_l3;
+    PWconv_Top u_layer3 (
+        .clk(clk), .rst_b(rst_b), .en(en),
+        .cnt_in(cnt_l2), .pos_in(pos_l2),
+        .pwconv_weight(pw_weight_wire),
+        .data_in(data_l2),              // 接收单路流
+        .cnt_out(cnt_l3), .pos_out(pos_l3),
+        .data_out(data_l3)              // 单路流出
+    );
+
+    // 5. PostProcess (后处理)
+    PostProcess u_post (
+        .clk(clk), .rst_b(rst_b), .en(en),
+        .cnt_in(cnt_l3), .pos_in(pos_l3),
+        .data_in(data_l3),              // 接收单路流
+        .valid(valid),
+        .float_out0(float_out0),
+        .float_out1(float_out1)
+    );
+
+endmodule
